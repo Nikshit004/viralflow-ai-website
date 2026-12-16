@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ViralFlow AI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">VF</span>
+        <span>ViralFlow AI</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.getElementById('main-nav').classList.toggle('open')">☰</button>
+      <nav id="main-nav">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="legal-wrap">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 16, 2026 • <strong>Application:</strong> ViralFlow AI • <strong>Operator:</strong> Wild AI Wonders</p>
+
+      <h2>1. Application Ownership &amp; Contact Information</h2>
+      <p>ViralFlow AI is an owner-operated local content automation tool developed and operated exclusively for the <strong>Wild AI Wonders</strong> brand. It is not offered as a public multi-user SaaS product. Privacy inquiries may be sent to <a href="mailto:wildaiwonders24@gmail.com">wildaiwonders24@gmail.com</a>.</p>
+
+      <h2>2. Google &amp; YouTube API Data Accessed</h2>
+      <p>When authorized by the channel owner via Google OAuth 2.0, ViralFlow AI requests only the minimum scopes required for channel verification and video publishing:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — Used solely to retrieve the authenticated channel ID, channel title, and handle to verify an exact match with the configured Wild AI Wonders channel before any upload.</li>
+        <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Used solely to upload operator-approved rendered MP4 videos and associated metadata (title, description, tags, language, privacy status, and synthetic-media disclosure) to the verified channel.</li>
+      </ul>
+
+      <h2>3. Purpose of OAuth Authorization</h2>
+      <p>OAuth authorization ensures that automated uploads target only the owner's explicitly verified YouTube channel and prevents accidental uploads to any other account. ViralFlow AI does not request, read, or store viewer personal data, YouTube comments, private analytics of third parties, or Google account passwords.</p>
+
+      <h2>4. Instagram Graph API Usage</h2>
+      <p>For Instagram Reels publishing, ViralFlow AI connects exclusively to the authorized Wild AI Wonders Professional Instagram account using the official Meta Graph API. It reads account identity and publishing quota status, uploads rendered Reel video binaries via Meta's resumable upload endpoint, and publishes operator-approved captions and AI-content disclosures.</p>
+
+      <h2>5. Local Credential &amp; Token Storage</h2>
+      <p>All OAuth client secrets, OAuth access/refresh tokens, Meta access tokens, and API keys are stored strictly on the operator's local macOS workstation (e.g., local `.env` and `credentials/` files with restrictive filesystem permissions and Git exclusions). ViralFlow AI does not operate a remote database or transmit credentials to third-party servers.</p>
+
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>Local production logs, SQLite state/publishing history, and rendered media outputs are retained locally on the operator's workstation (with configurable retention policies for daily outputs). The operator may delete local tokens, SQLite databases, or media files at any time directly from the local filesystem.</p>
+
+      <h2>7. Third-Party AI Service Processing</h2>
+      <p>To generate stories, scripts, and Hindi voiceovers, ViralFlow AI sends text prompts and narration scripts to configured Google Gemini API endpoints. No third-party user personal data is included in these prompts.</p>
+
+      <h2>8. Data Sharing &amp; Disclosure</h2>
+      <p>ViralFlow AI does not sell, rent, trade, or share Google user data, OAuth tokens, or channel credentials with any third party. Video files and metadata are transmitted only to the official YouTube Data API and Meta Graph API endpoints when publishing is explicitly enabled by the operator.</p>
+
+      <h2>9. Revoking Google Account Access</h2>
+      <p>The operator can revoke ViralFlow AI's access to Google/YouTube at any time via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>, as well as by deleting the local OAuth token file on the workstation.</p>
+
+      <h2>10. Google API Services User Data Policy &amp; YouTube Terms of Service</h2>
+      <p>ViralFlow AI's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements. Use of YouTube API features is also subject to the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.</p>
+
+      <h2>11. Security Practices</h2>
+      <p>Local security controls include restrictive file permissions (`600`/`700`), automated secret redaction in logs and reports, SSL/TLS certificate verification via `certifi`/`truststore`, channel ID exact-match enforcement, duplicate upload prevention, and an emergency stop switch.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>© 2026 ViralFlow AI • Wild AI Wonders • <a href="mailto:wildaiwonders24@gmail.com">wildaiwonders24@gmail.com</a></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
